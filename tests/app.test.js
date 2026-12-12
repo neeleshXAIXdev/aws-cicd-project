@@ -6,7 +6,9 @@ describe("Application Tests", () => {
     const response = await request(app).get("/");
 
     expect(response.statusCode).toBe(200);
-    expect(response.text).toBe("Welcome to AWS DevOps CI/CD Project!");
+    expect(response.text).toBe(
+      "Welcome to AWS DevOps CI/CD Project - Version 2!",
+    );
   });
 
   test("Health endpoint should return healthy status", async () => {
